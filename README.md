@@ -1,2 +1,2 @@
-# Project-Atlas
-Amazon AI powered Optimization Engine
+# Addoc __ Amazon Ads
+Amazon PPC Optimizer
